@@ -1,0 +1,8 @@
+# Opcional: sobrescreva campos extraídos automaticamente.
+# Exemplo:
+# caso:
+#   autor:
+#     nome: "NOME CONFIRMADO"
+# valor_causa_regra:
+#   parcelas_vencidas_limite: 12
+#   incluir_12_vincendas: true
